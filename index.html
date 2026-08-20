@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickCart - Premium Electronics</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Quick<span>Cart</span></div>
+
+        <p>Premium Electronics • Smart Deals • Fast Shopping</p>
+
+        <div class="header-badge">
+            ⚡ PREMIUM ELECTRONICS STORE
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- PRODUCT SECTION -->
+        <main>
+            <div class="section-title">
+                <div>
+                    <span class="small-title">EXPLORE OUR COLLECTION</span>
+                    <h2>Latest Electronics</h2>
+                </div>
+
+                <div class="product-count">
+                    <span id="product-count">0</span> Products
+                </div>
+            </div>
+
+            <div class="products-grid" id="products-container">
+                <!-- Products loaded using JavaScript -->
+            </div>
+        </main>
+
+
+        <!-- CART -->
+        <aside class="cart-container">
+
+            <div class="cart-header">
+                <div>
+                    <span class="small-title">YOUR ORDER</span>
+                    <h3>Shopping Cart 🛒</h3>
+                </div>
+
+                <span class="cart-count" id="cart-icon-count">0</span>
+            </div>
+
+            <div id="cart-items-wrapper">
+                <p class="cart-empty" id="empty-msg">
+                    🛍️ Your cart is empty
+                    <br>
+                    <small>Add some premium products!</small>
+                </p>
+            </div>
+
+            <div class="cart-summary">
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="cart-total">₹0.00</span>
+                </div>
+
+                <div class="summary-row delivery">
+                    <span>Delivery</span>
+                    <span>FREE</span>
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-row grand-total">
+                    <span>Total Amount</span>
+                    <span id="cart-grand-total">₹0.00</span>
+                </div>
+
+                <button class="btn-checkout" onclick="checkout()">
+                    Proceed to Checkout →
+                </button>
+
+                <p class="secure-text">
+                    🔒 Secure & Safe Checkout
+                </p>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>© 2026 QuickCart • Premium Electronics Marketplace</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
